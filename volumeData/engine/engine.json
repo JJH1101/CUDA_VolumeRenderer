@@ -1,0 +1,50 @@
+{
+    "denFile": "engine.den",
+    "volumeSize": [256, 256, 110],
+
+    "minVoxelOpacity": 0.02,
+    "maxRayOpacity": 0.95,
+    "opacityRamp": [
+        {"density": 0, "opacity": 0.0},
+        {"density": 67, "opacity": 0.0},
+        {"density": 93, "opacity": 0.157},
+        {"density": 180, "opacity": 0.157},
+        {"density": 200, "opacity": 1.0},
+        {"density": 255, "opacity": 1.0}
+    ],
+
+    "gradientMin": 0,
+    "gradientMax": 60,
+
+    "materials": [
+        {
+            "name": "engine block body",
+            "color": [0.776471, 1.427451, 2.0],
+            "composition": [
+                {"density": 0, "weight": 0.0},
+                {"density": 67, "weight": 0.0},
+                {"density": 93, "weight": 1.0},
+                {"density": 180, "weight": 1.0},
+                {"density": 200, "weight": 0.0},
+                {"density": 255, "weight": 0.0}
+            ]
+        },
+        {
+            "name": "valve fittings and side plate",
+            "color": [0.129412, 0.364706, 2.0],
+            "composition": [
+                {"density": 0, "weight": 0.0},
+                {"density": 180, "weight": 0.0},
+                {"density": 200, "weight": 1.0},
+                {"density": 255, "weight": 1.0}
+            ]
+        }
+    ],
+
+    "ambient": 0.117647,
+    "diffuse": 0.274510,
+    "specular": 0.392157,
+    "shinyness": 10,
+
+    "lightDir": [-0.3, 1.0, -1.0]
+}

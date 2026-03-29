@@ -1,0 +1,19 @@
+This README file describes the files ending with a .vprdemo extension
+that can be found in the subdirectories of this directory.
+
+Each .vprdemo file contains a set of rendering parameters for one of
+the volume data sets found on this ftp site.  The parameters are used
+by vprdemo, the demo program that comes with the vprender application
+also available from this ftp site.  If you don't plan to use vprdemo or
+vprender then the .vprdemo files probably are not useful to you, although
+they do contain suggested classification ramps for each of the data
+sets.
+
+To install a demo, first download the volume data (stored in a .den
+file) and the .vprdemo file(s) for the data set.  Put them in the
+"demo" directory that comes with the vprender distribution.  Also
+uncompress the .den file.
+
+Now run vprdemo (following the instructions in the README file that
+comes with it).  The new demo should appear in the menu of available
+demos.

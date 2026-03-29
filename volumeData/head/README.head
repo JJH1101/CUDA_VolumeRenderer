@@ -1,0 +1,38 @@
+This directory contains volume data derived from a CT scan of a human
+cadaver head.  The data is in .den format (see the file format
+description in ../README.format) and has been compressed.
+
+The CT scan is from the Chapel Hill Volume Rendering Test Dataset,
+Volume II (available from omicron.cs.unc.edu [128.109.136.159]
+in pub/softlab/CHVRTD/volII).  The data was taken on the General
+Electric CT Scanner and provided courtesy of North Carolina Memorial
+Hospital.  You may redistribute this data provided you include the
+above information about the source of the data.
+
+Contents:
+
+head.den.Z		256x256x113 voxel data set
+			the voxels must be scaled 2x in the Z dimension
+
+headsmall.den.Z		128x128x113 voxel data set derived from head.den
+			by applying a box filter; no further scaling is
+			necessary
+
+bighead.den.Z		256x256x225 voxel data set derived from head.den
+			by applying a cubic bspline filter; no further
+			scaling is necessary
+
+bighead.vprdemo		rendering parameters for bighead.den,
+			classified to reveal bone
+                        (use with the "vprdemo" program that
+                        comes with vprender)
+
+head_skin.vprdemo	rendering parameters for bighead.den,
+			classified to revealsemi-transparent skin and bone
+                        (use with the "vprdemo" program that
+                        comes with vprender)
+
+face.vprdemo		rendering parameters for bighead.den,
+			with interactive classification
+                        (use with the "vprdemo" program that
+                        comes with vprender)

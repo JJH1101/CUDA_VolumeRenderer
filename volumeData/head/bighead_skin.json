@@ -1,0 +1,47 @@
+{
+    "denFile": "bighead.den",
+    "volumeSize": [256, 256, 225],
+
+    "minVoxelOpacity": 0.05,
+    "maxRayOpacity": 0.95,
+    "opacityRamp": [
+        {"density": 0, "opacity": 0.0},
+        {"density": 80, "opacity": 0.38},
+        {"density": 135, "opacity": 1.0},
+        {"density": 255, "opacity": 1.0}
+    ],
+
+    "gradientMin": 0,
+    "gradientMax": 70,
+
+    "materials": [
+        {
+            "name": "skin",
+            "color": [1.0, 0.749, 0.502],
+            "composition": [
+                {"density": 0, "weight": 1.0},
+                {"density": 90, "weight": 1.0},
+                {"density": 130, "weight": 0.0},
+                {"density": 255, "weight": 0.0}
+            ]
+        },
+        {
+            "name": "bone",
+            "color": [0.933, 0.933, 0.557],
+            "composition": [
+                {"density": 0, "weight": 0.0},
+                {"density": 90, "weight": 0.0},
+                {"density": 130, "weight": 1.0},
+                {"density": 255, "weight": 1.0}
+            ]
+        }
+    ],
+
+    "ambient": 0.117647,
+    "diffuse": 0.392157,
+    "specular": 0.509804,
+    "shinyness": 10,
+
+    "lightDir": [0.3, 0.3, -1.0]
+}
+
